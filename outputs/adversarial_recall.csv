@@ -1,0 +1,25 @@
+model,transformation,recall
+Keyword Rules,none,0.10276344617994204
+Naive Bayes,none,0.9704572761325889
+Logistic Regression,none,0.9734256837939077
+Gradient Boosted Trees,none,0.9541310339953354
+Keyword Rules,padding,0.10276344617994204
+Naive Bayes,padding,0.9761820623365609
+Logistic Regression,padding,0.9718001272174712
+Gradient Boosted Trees,padding,0.9415506396211747
+Keyword Rules,obfuscation,0.029330694748745494
+Naive Bayes,obfuscation,0.970598628878366
+Logistic Regression,obfuscation,0.9734256837939077
+Gradient Boosted Trees,obfuscation,0.9534242702664499
+Keyword Rules,html_split,0.029330694748745494
+Naive Bayes,html_split,0.9713053926072513
+Logistic Regression,html_split,0.9731429783023535
+Gradient Boosted Trees,html_split,0.9562513251819916
+Keyword Rules,random_insert,0.10276344617994204
+Naive Bayes,random_insert,0.9752632694890099
+Logistic Regression,random_insert,0.9248003392465899
+Gradient Boosted Trees,random_insert,0.9384408792140787
+Keyword Rules,adaptive_worst_case,0.029330694748745494
+Naive Bayes,adaptive_worst_case,0.9591490564704219
+Logistic Regression,adaptive_worst_case,0.9247296628737013
+Gradient Boosted Trees,adaptive_worst_case,0.9055763658209061
